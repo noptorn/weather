@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weather Resource Loader"
+  short_description: "Select and check Weather image references"
+  default_prompt: "Use $weather-resource-loader to select the map, visual reference and logo for this Weather Image Prompt."

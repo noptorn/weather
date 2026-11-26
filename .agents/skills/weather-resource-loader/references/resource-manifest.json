@@ -1,0 +1,72 @@
+{
+  "repository": "noptorn/weather",
+  "branch": "main",
+  "raw_base_url": "https://raw.githubusercontent.com/noptorn/weather/",
+  "rules_reviewed_against": {
+    "master": "Prompt-weather-master-v4.29.md",
+    "style": "StyleSource_V9.32.md"
+  },
+  "resources": {
+    "CTR_STYLE": {
+      "path": "ImageSource/ImageCTRHot.png",
+      "mode": "STYLE_ONLY",
+      "format": "PNG"
+    },
+    "MAP_PROVINCE": {
+      "path": "ImageSource/ThaiMap-Province.jpg",
+      "mode": "GEOMETRY_ONLY",
+      "format": "JPEG"
+    },
+    "MAP_REGION": {
+      "path": "ImageSource/ThaiMap-Region.jpg",
+      "mode": "GEOMETRY_ONLY",
+      "format": "JPEG"
+    },
+    "LOGO": {
+      "path": "ImageSource/SanhaTham_Logo_Transparent.png",
+      "mode": "EXACT_ASSET",
+      "format": "PNG"
+    },
+    "WATERMARK": {
+      "path": "ImageSource/SanhaTham_Logo_Watermark.png",
+      "mode": "EXACT_ASSET",
+      "format": "PNG"
+    }
+  },
+  "routing": {
+    "cover": {
+      "map_required": true,
+      "brand": "LOGO",
+      "style_reference": "CTR_STYLE"
+    },
+    "regional": {
+      "map_required": true,
+      "brand": "WATERMARK"
+    },
+    "summary": {
+      "map_required": false,
+      "brand": "WATERMARK"
+    },
+    "onepage": {
+      "map_required": false,
+      "brand": "WATERMARK"
+    },
+    "information": {
+      "map_required": false,
+      "brand": "WATERMARK"
+    }
+  },
+  "map_modes": {
+    "none": [],
+    "region": [
+      "MAP_REGION"
+    ],
+    "province": [
+      "MAP_PROVINCE"
+    ],
+    "both": [
+      "MAP_REGION",
+      "MAP_PROVINCE"
+    ]
+  }
+}
